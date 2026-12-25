@@ -14,6 +14,11 @@
       "id": "softserve",
       "name": "SoftServe",
       "careersUrl": "https://career.softserveinc.com/en-us/vacancies"
+    },
+    {
+      "id": "zoolatech",
+      "name": "Zoolatech",
+      "careersUrl": "https://zoolatech.com/career/vacancies/"
     }
   ]
 }

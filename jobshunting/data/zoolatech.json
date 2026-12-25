@@ -1,0 +1,89 @@
+{
+  "id": "zoolatech",
+  "company": "Zoolatech",
+  "careersUrl": "https://zoolatech.com/career/vacancies/",
+  "checkedAt": "2026-12-25T14:26:17Z",
+  "jobs": [
+    {
+      "slug": "277731",
+      "title": "Junior Software Engineer",
+      "location": "Poland, Central Europe",
+      "tags": [
+        "Junior",
+        "Go",
+        "Java"
+      ],
+      "url": "https://zoolatech.com/career/vacancies/junior-software-engineer-go-java-wroclaw-poland-277731.html",
+      "firstSeen": "2026-12-25T14:26:17Z"
+    },
+    {
+      "slug": "275310",
+      "title": "Senior MLOps Engineer",
+      "location": "Poland, Central Europe",
+      "tags": [
+        "Senior",
+        "Python"
+      ],
+      "url": "https://zoolatech.com/career/vacancies/senior-mlops-engineer-python-wroclaw-poland-275310.html",
+      "firstSeen": "2026-12-25T14:26:17Z"
+    },
+    {
+      "slug": "278070",
+      "title": "Sr./Staff Full Stack Engineer (Java-heavy)",
+      "location": "Poland, Central Europe, Eastern Europe",
+      "tags": [
+        "Senior",
+        "Java",
+        "JS"
+      ],
+      "url": "https://zoolatech.com/career/vacancies/sr-staff-full-stack-engineer-java-heavy-java-js-wroclaw-poland-278070.html",
+      "firstSeen": "2026-12-25T14:26:17Z"
+    },
+    {
+      "slug": "276636",
+      "title": "Solution Architect",
+      "location": "Poland, Central Europe",
+      "tags": [
+        "Senior",
+        "Data"
+      ],
+      "url": "https://zoolatech.com/career/vacancies/solution-architect-data-wroclaw-poland-276636.html",
+      "firstSeen": "2026-12-25T14:26:17Z"
+    },
+    {
+      "slug": "278069",
+      "title": "Sr./Staff React Native Engineer",
+      "location": "Poland, Central Europe",
+      "tags": [
+        "Senior",
+        "React Native"
+      ],
+      "url": "https://zoolatech.com/career/vacancies/sr-staff-react-native-engineer-react-native-wroclaw-poland-278069.html",
+      "firstSeen": "2026-12-25T14:26:17Z"
+    },
+    {
+      "slug": "272237",
+      "title": "Enterprise Architect",
+      "location": "Poland, Ukraine, Central Europe",
+      "tags": [
+        "Lead",
+        "Devops",
+        "Management",
+        "Security"
+      ],
+      "url": "https://zoolatech.com/career/vacancies/enterprise-architect-devops-management-security-wroclaw-poland-272237.html",
+      "firstSeen": "2026-12-25T14:26:17Z"
+    },
+    {
+      "slug": "272997",
+      "title": "Lead Agentic AI Engineer",
+      "location": "Central Europe",
+      "tags": [
+        "Senior",
+        "Data Science"
+      ],
+      "url": "https://zoolatech.com/career/vacancies/lead-agentic-ai-engineer-data-science-other-central-europe-272997.html",
+      "firstSeen": "2026-12-25T14:26:17Z"
+    }
+  ]
+}
