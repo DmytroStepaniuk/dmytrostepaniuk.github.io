@@ -19,6 +19,11 @@
       "id": "zoolatech",
       "name": "Zoolatech",
       "careersUrl": "https://zoolatech.com/career/vacancies/"
+    },
+    {
+      "id": "nix",
+      "name": "N-iX",
+      "careersUrl": "https://careers.n-ix.com/jobs/"
     }
   ]
 }
