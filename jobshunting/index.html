@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Jobs hunting</title>
+    <link rel="stylesheet" href="jobs.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Jobs hunting</h1>
+        <p id="summary" aria-live="polite">Завантаження…</p>
+        <button id="mark-all" type="button" hidden>Позначити все прочитаним</button>
+      </header>
+      <ul id="companies" class="companies"></ul>
+      <p id="status" role="status"></p>
+      <footer><a href="../">← CV</a></footer>
+    </main>
+    <script src="jobs.js"></script>
+  </body>
+</html>

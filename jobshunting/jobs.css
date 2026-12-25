@@ -1,0 +1,62 @@
+@font-face { font-family: "e-Ukraine"; font-weight: 400; font-display: swap; src: url("../assets/fonts/e-Ukraine-Regular.otf") format("opentype"); }
+@font-face { font-family: "e-Ukraine"; font-weight: 500; font-display: swap; src: url("../assets/fonts/e-Ukraine-Medium.otf") format("opentype"); }
+@font-face { font-family: "e-Ukraine"; font-weight: 700; font-display: swap; src: url("../assets/fonts/e-Ukraine-Bold.otf") format("opentype"); }
+
+:root {
+  --ink: #1c1712;
+  --wall: #e6d9b8;
+  --wall-dim: #cbbd98;
+  --bg: #0b0907;
+  --accent: #b5441f;
+  --font: "e-Ukraine", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; background: var(--bg); }
+
+body { font-family: var(--font); color: var(--wall); line-height: 1.45; }
+
+main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+
+h1 { margin: 0 0 8px; font-size: 2rem; font-weight: 700; letter-spacing: .02em; }
+
+#summary { margin: 0 0 16px; color: var(--wall-dim); }
+
+#mark-all {
+  font: inherit; font-size: .85rem; color: var(--wall); background: none;
+  border: 1px solid var(--wall-dim); border-radius: 6px; padding: 6px 12px; cursor: pointer;
+}
+#mark-all:hover, #mark-all:focus-visible { background: var(--wall); color: var(--ink); }
+
+.companies { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 12px; }
+
+.company { background: var(--wall); color: var(--ink); border-radius: 10px; overflow: hidden; }
+
+.card {
+  width: 100%; display: flex; align-items: center; gap: 12px; padding: 16px 18px;
+  font: inherit; color: inherit; background: none; border: 0; text-align: left; cursor: pointer;
+}
+.card:hover, .card:focus-visible { background: rgba(28, 23, 18, .08); }
+.card .name { flex: 1; font-size: 1.15rem; font-weight: 700; }
+.card .meta { font-size: .8rem; color: #5a4e3c; }
+.badge { background: var(--accent); color: #fff; border-radius: 999px; padding: 2px 10px; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+.badge.zero { background: none; color: #5a4e3c; font-weight: 400; padding: 2px 0; }
+
+.panel { padding: 4px 18px 18px; border-top: 1px solid rgba(28, 23, 18, .2); }
+.panel[hidden] { display: none; }
+.panel .empty { margin: 12px 0 0; color: #5a4e3c; }
+.panel .all { display: inline-block; margin-top: 12px; color: var(--ink); font-size: .9rem; }
+
+.jobs { list-style: none; margin: 0; padding: 0; }
+.job { padding: 12px 0; border-bottom: 1px solid rgba(28, 23, 18, .15); }
+.job:last-child { border-bottom: 0; }
+.job a.title { color: var(--ink); font-weight: 500; }
+.job .sub { margin-top: 2px; font-size: .85rem; color: #5a4e3c; }
+.job .new-mark { margin-right: 6px; color: var(--accent); font-size: .75rem; font-weight: 700; }
+.tags { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { border: 1px solid rgba(28, 23, 18, .35); border-radius: 4px; padding: 0 6px; font-size: .75rem; }
+
+#status { margin-top: 24px; color: var(--wall-dim); }
+footer { margin-top: 40px; font-size: .9rem; }
+footer a { color: var(--wall-dim); }
