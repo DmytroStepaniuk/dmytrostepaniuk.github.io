@@ -1,0 +1,268 @@
+{
+  "id": "softserve",
+  "company": "SoftServe",
+  "careersUrl": "https://career.softserveinc.com/en-us/vacancies",
+  "checkedAt": "2026-12-25T14:02:05Z",
+  "jobs": [
+    {
+      "slug": "92108",
+      "title": "Cloud Cybersecurity Architect",
+      "location": "Ukraine",
+      "tags": [
+        "Manager"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/cloud-cybersecurity-architect-92108",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "92041",
+      "title": "DevSecOps Senior Engineer (AWS)",
+      "location": "Poland",
+      "tags": [
+        "Senior",
+        "AWS"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/devsecops-senior-engineer-aws-92041",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91003",
+      "title": "Senior JS Full Stack Engineer (Backend-focused)",
+      "location": "Bulgaria, Romania, Ukraine",
+      "tags": [
+        "Senior",
+        "JS"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-js-full-stack-engineer-backend-focused-91003",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91231",
+      "title": "Senior JS Full stack Engineer",
+      "location": "Romania",
+      "tags": [
+        "Senior",
+        "JS"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-js-full-stack-engineer-91231",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "92042",
+      "title": "Senior AI Engineer",
+      "location": "Poland",
+      "tags": [
+        "Senior",
+        "AI"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-ai-engineer-92042",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "92040",
+      "title": "Senior ML Engineer",
+      "location": "Poland",
+      "tags": [
+        "Senior",
+        "ML"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-ml-engineer-92040",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "92059",
+      "title": "Senior Java Engineer",
+      "location": "Romania",
+      "tags": [
+        "Senior",
+        "Java"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-java-engineer-92059",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "92016",
+      "title": "Senior Full Stack Developer (Python/React/FastAPI)",
+      "location": "Romania",
+      "tags": [
+        "Senior",
+        "Python",
+        "React"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-full-stack-developer-pythonreactfastapi-92016",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91963",
+      "title": "Lead Full-stack Software Engineer",
+      "location": "Poland",
+      "tags": [
+        "Lead"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/lead-full-stack-software-engineer-91963",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91962",
+      "title": "Full-stack Software Engineer",
+      "location": "Poland",
+      "tags": [
+        "Middle"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/full-stack-software-engineer-91962",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91937",
+      "title": "Senior Node.JS Engineer (Electron)",
+      "location": "Ukraine",
+      "tags": [
+        "Senior",
+        "JS"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-nodejs-engineer-electron-91937",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91462",
+      "title": "Senior Full Stack Engineer (React Native + Java)",
+      "location": "Ukraine, Poland",
+      "tags": [
+        "Senior",
+        "React",
+        "Java"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-full-stack-engineer-react-native-java-91462",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91703",
+      "title": "Associate Cloud Solutions Architect (Azure/GCP)",
+      "location": "Germany, Bulgaria, Poland, Romania",
+      "tags": [
+        "Lead",
+        "Azure",
+        "GCP"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/associate-cloud-solutions-architect-azuregcp-91703",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91771",
+      "title": "Senior AI Engineer",
+      "location": "Poland, Ukraine",
+      "tags": [
+        "Senior",
+        "AI"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-ai-engineer-91771",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91590",
+      "title": "Senior Go developer",
+      "location": "Poland",
+      "tags": [
+        "Senior",
+        "Go"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-go-developer-91590",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91742",
+      "title": "Senior Full Stack Software Engineer",
+      "location": "Bulgaria, Poland, Romania",
+      "tags": [
+        "Senior"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-full-stack-software-engineer-91742",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91730",
+      "title": "AI Enabled DevOps Engineer (w/ Databricks)",
+      "location": "Romania, Poland",
+      "tags": [
+        "Senior",
+        "AI",
+        "DevOps"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/ai-enabled-devops-engineer-w-databricks-91730",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91741",
+      "title": "Solutions Architect",
+      "location": "Bulgaria, Poland, Romania",
+      "tags": [
+        "Manager"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/solutions-architect-91741",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91646",
+      "title": "Lead Full Stack Software Engineer",
+      "location": "Poland",
+      "tags": [
+        "Lead"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/lead-full-stack-software-engineer-91646",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91588",
+      "title": "Lead Full Stack Software Engineer",
+      "location": "Bulgaria, Poland, Romania",
+      "tags": [
+        "Lead"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/lead-full-stack-software-engineer-91588",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91380",
+      "title": "DevSecOps Architect",
+      "location": "Bulgaria, Poland",
+      "tags": [
+        "Lead"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/devsecops-architect-91380",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "91038",
+      "title": "Senior Platform Engineer (Golang)",
+      "location": "Bulgaria, Poland, Romania",
+      "tags": [
+        "Senior",
+        "Golang"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/senior-platform-engineer-golang-91038",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "89980",
+      "title": "AI / ML Solution Architect",
+      "location": "Bulgaria, Poland",
+      "tags": [
+        "Manager",
+        "AI",
+        "ML"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/ai-ml-solution-architect-89980",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    },
+    {
+      "slug": "89982",
+      "title": "Lead Machine Learning Engineer",
+      "location": "Bulgaria, Poland",
+      "tags": [
+        "Lead"
+      ],
+      "url": "https://career.softserveinc.com/en-us/vacancies/lead-machine-learning-engineer-89982",
+      "firstSeen": "2026-12-25T14:02:05Z"
+    }
+  ]
+}

@@ -1,6 +1,19 @@
 {
   "companies": [
-    { "id": "svitla", "name": "Svitla Systems", "careersUrl": "https://svitla.com/career" },
-    { "id": "epam", "name": "EPAM", "careersUrl": "https://careers.epam.com/en/jobs/ukraine?vacancy_type=remote" }
+    {
+      "id": "svitla",
+      "name": "Svitla Systems",
+      "careersUrl": "https://svitla.com/career"
+    },
+    {
+      "id": "epam",
+      "name": "EPAM",
+      "careersUrl": "https://careers.epam.com/en/jobs/ukraine?vacancy_type=remote"
+    },
+    {
+      "id": "softserve",
+      "name": "SoftServe",
+      "careersUrl": "https://career.softserveinc.com/en-us/vacancies"
+    }
   ]
 }
