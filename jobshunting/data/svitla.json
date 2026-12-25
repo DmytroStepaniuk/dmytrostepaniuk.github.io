@@ -2,6 +2,289 @@
   "id": "svitla",
   "company": "Svitla Systems",
   "careersUrl": "https://svitla.com/career",
-  "checkedAt": null,
-  "jobs": []
+  "checkedAt": "2026-12-25T12:57:47Z",
+  "jobs": [
+    {
+      "slug": "ai-pod-lead-1798048108",
+      "title": "AI Pod Lead",
+      "location": "United Kingdom",
+      "tags": [
+        "Python",
+        "TypeScript",
+        "LLM",
+        "AI Agents",
+        "Tool Calling",
+        "LLM Evals"
+      ],
+      "url": "https://svitla.com/career/job/ai-pod-lead-1798048108",
+      "posted": "2026-12-23T17:48:28.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "ai-workflow-engineer-1798045057",
+      "title": "AI WORKFLOW ENGINEER",
+      "location": "Remote",
+      "tags": [
+        "Python",
+        "TypeScript",
+        "LLM",
+        "AI Agents",
+        "Tool Calling",
+        "APIs",
+        "LLM Evals"
+      ],
+      "url": "https://svitla.com/career/job/ai-workflow-engineer-1798045057",
+      "posted": "2026-12-23T16:57:37.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-ai-engineer-voice-chat-1797852777",
+      "title": "Senior AI Engineer (Voice & Chat)",
+      "location": "Ukraine",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "LLM",
+        "RAG",
+        "Voice AI",
+        "Kubernetes",
+        "LangGraph",
+        "WebRTC"
+      ],
+      "url": "https://svitla.com/career/job/senior-ai-engineer-voice-chat-1797852777",
+      "posted": "2026-12-21T11:32:57.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-ai-engineer-voice-chat-1797852743",
+      "title": "Senior AI Engineer (Voice & Chat)",
+      "location": "Remote",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "LLM",
+        "RAG",
+        "Voice AI",
+        "Kubernetes",
+        "LangGraph",
+        "WebRTC"
+      ],
+      "url": "https://svitla.com/career/job/senior-ai-engineer-voice-chat-1797852743",
+      "posted": "2026-12-21T11:32:23.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-full-stack-software-engineer-1797848665",
+      "title": "Senior Full Stack Software Engineer",
+      "location": "Remote",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "TypeScript",
+        "REST",
+        "GraphQL",
+        "MongoDB",
+        "CI/CD"
+      ],
+      "url": "https://svitla.com/career/job/senior-full-stack-software-engineer-1797848665",
+      "posted": "2026-12-21T10:24:25.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "principalsenior-full-java-stack-engineer-1797509745",
+      "title": "Principal/Senior Full (Java) Stack Engineer",
+      "location": "Ukraine",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Spring Cloud",
+        "Microservices",
+        "React",
+        "TypeScript",
+        "REST"
+      ],
+      "url": "https://svitla.com/career/job/principalsenior-full-java-stack-engineer-1797509745",
+      "posted": "2026-12-17T12:15:46.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "seniorprincipal-ai-engineer-1797505422",
+      "title": "Senior/Principal AI Engineer",
+      "location": "Remote",
+      "tags": [
+        "Python",
+        "LLM",
+        "AI Agents",
+        "MCP",
+        "LangGraph",
+        "LLM Evals",
+        "Azure",
+        "SQL"
+      ],
+      "url": "https://svitla.com/career/job/seniorprincipal-ai-engineer-1797505422",
+      "posted": "2026-12-17T11:03:42.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "platform-engineer-gcp-1797344309",
+      "title": "Senior Platform Engineer",
+      "location": "Remote",
+      "tags": [
+        "GCP",
+        "SRE",
+        "IAM",
+        "Policy as Code",
+        "Developer Platform",
+        "Security"
+      ],
+      "url": "https://svitla.com/career/job/platform-engineer-gcp-1797344309",
+      "posted": "2026-12-15T14:18:29.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "platform-sre-engineer-1796993916",
+      "title": "Platform SRE Engineer",
+      "location": "Remote",
+      "tags": [
+        "SRE",
+        "Zero Trust",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Python"
+      ],
+      "url": "https://svitla.com/career/job/platform-sre-engineer-1796993916",
+      "posted": "2026-12-11T12:58:36.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-full-stack-game-developer-1796896623",
+      "title": "Senior Full-Stack Game Developer",
+      "location": "Ukraine",
+      "tags": [
+        "TypeScript",
+        "JavaScript",
+        "WebGL",
+        "Node.js",
+        "Go",
+        "WebSockets",
+        "Redis"
+      ],
+      "url": "https://svitla.com/career/job/senior-full-stack-game-developer-1796896623",
+      "posted": "2026-12-10T09:57:03.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-front-end-developer-1796812848",
+      "title": "Senior Front End Developer",
+      "location": "Ukraine",
+      "tags": [
+        "React",
+        "Redux",
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "WebAssembly"
+      ],
+      "url": "https://svitla.com/career/job/senior-front-end-developer-1796812848",
+      "posted": "2026-12-09T10:40:49.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-front-end-developer-1796812010",
+      "title": "SENIOR FRONT END DEVELOPER (REACT / 3D GRAPHICS)",
+      "location": "Poland",
+      "tags": [
+        "React",
+        "Redux",
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "WebAssembly"
+      ],
+      "url": "https://svitla.com/career/job/senior-front-end-developer-1796812010",
+      "posted": "2026-12-09T10:26:51.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-front-end-developer-1796811956",
+      "title": "SENIOR FRONT END DEVELOPER (REACT / 3D GRAPHICS)",
+      "location": "Remote",
+      "tags": [
+        "React",
+        "Redux",
+        "TypeScript",
+        "Three.js",
+        "WebGPU",
+        "WebAssembly"
+      ],
+      "url": "https://svitla.com/career/job/senior-front-end-developer-1796811956",
+      "posted": "2026-12-09T10:25:56.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-platform-engineer-1796290943",
+      "title": "Senior Platform Engineer (with backend experience)",
+      "location": "Romania",
+      "tags": [
+        "Kubernetes",
+        "GitHub Actions",
+        "Terraform",
+        "Ansible",
+        "CI/CD",
+        "Containers"
+      ],
+      "url": "https://svitla.com/career/job/senior-platform-engineer-1796290943",
+      "posted": "2026-12-03T09:42:24.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-platform-engineer-1796290806",
+      "title": "Senior Platform Engineer (with backend experience)",
+      "location": "Poland",
+      "tags": [
+        "Kubernetes",
+        "GitHub Actions",
+        "Terraform",
+        "Ansible",
+        "CI/CD",
+        "Containers"
+      ],
+      "url": "https://svitla.com/career/job/senior-platform-engineer-1796290806",
+      "posted": "2026-12-03T09:40:07.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-infrastructure-engineerdevops-1794570166",
+      "title": "Senior Infrastructure Engineer\\DevOps",
+      "location": "Poland",
+      "tags": [
+        "DevOps",
+        "CI/CD",
+        "High Availability",
+        "Scalability",
+        "Security"
+      ],
+      "url": "https://svitla.com/career/job/senior-infrastructure-engineerdevops-1794570166",
+      "posted": "2026-11-13T11:42:47.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "principal-ai-engineer-1793265232",
+      "title": "Principal AI engineer",
+      "location": "Remote",
+      "tags": [
+        "LLM",
+        "AI Coding Agents",
+        "SDLC",
+        "Tech Leadership"
+      ],
+      "url": "https://svitla.com/career/job/principal-ai-engineer-1793265232",
+      "posted": "2026-10-29T09:13:53.000Z",
+      "firstSeen": "2026-12-25T12:57:47Z"
+    }
+  ]
 }
