@@ -2,7 +2,7 @@
   "id": "epam",
   "company": "EPAM",
   "careersUrl": "https://careers.epam.com/en/jobs/ukraine?vacancy_type=remote",
-  "checkedAt": "2026-12-25T13:15:53Z",
+  "checkedAt": "2026-12-25T13:20:04Z",
   "jobs": [
     {
       "slug": "bltrseyrkndsjo8zpje",
@@ -69,6 +69,284 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "blt076c4l7lf69gn4cl",
+      "title": "Lead C# Software Engineer - Market Risk",
+      "location": "Poland, Spain (remote)",
+      "tags": [
+        ".NET",
+        "C#",
+        "CI/CD",
+        "Capital Markets",
+        "Market Risk",
+        "SQL",
+        "Software Development Methodologies",
+        "Control-M"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt076c4l7lf69gn4cl_en",
+      "posted": "2026-12-23T10:06:49.572Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltxzstnm7v1gt7z2f6",
+      "title": "Senior Forward Deployed Engineer",
+      "location": "Hungary, Poland, Czech Republic, Bulgaria, Croatia, Montenegro, Serbia, Romania, Slovakia, Latvia, Lithuania (remote)",
+      "tags": [
+        "AI Native Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltxzstnm7v1gt7z2f6_en",
+      "posted": "2026-12-18T10:26:48.473Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt2if80oyo1qu2cbyo",
+      "title": "Senior Software Engineer with DevOps expertise",
+      "location": "Poland (remote)",
+      "tags": [
+        "JavaScript (Fullstack)",
+        "Amazon Web Services",
+        "DevOps",
+        "Kubernetes",
+        "Terraform",
+        "TypeScript",
+        "AI Solution Engineering",
+        "Python"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt2if80oyo1qu2cbyo_en",
+      "posted": "2026-12-17T14:29:58.079Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt98s6abk0fgviuol0",
+      "title": "Lead Integration Developer",
+      "location": "Poland (remote)",
+      "tags": [
+        "APIs and Integration",
+        "Cloud",
+        "AI",
+        "Large Language Models (LLM)",
+        "Model Context Protocol (MCP)",
+        "AWS Bedrock",
+        "Google Vertex AI"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt98s6abk0fgviuol0_en",
+      "posted": "2026-12-16T14:59:51.544Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltimzj3s4lsusq7gfo",
+      "title": "Senior AI Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "AI Solution Engineering",
+        "Large Language Models (LLM)",
+        "AI Technologies",
+        "Python",
+        "Machine Learning"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltimzj3s4lsusq7gfo_en",
+      "posted": "2026-12-16T11:31:13.496Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltx1wsejsi3y4uanuk",
+      "title": "AI Architect",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "AI Solution Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltx1wsejsi3y4uanuk_en",
+      "posted": "2026-12-16T11:31:12.137Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt3lrwlpjsso9kgfac",
+      "title": "AI Software Engineer",
+      "location": "Czech Republic (remote)",
+      "tags": [
+        "AI Solution Engineering",
+        "Python",
+        "FastAPI",
+        "Streamlit",
+        "Gemini Protocol",
+        "LangGraph",
+        "LlamaIndex"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt3lrwlpjsso9kgfac_en",
+      "posted": "2026-12-16T11:31:12.057Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltpj16pwoy737zrlsp",
+      "title": "Senior Google Cloud Platform Engineer, DevOps",
+      "location": "Poland (remote)",
+      "tags": [
+        "Google Cloud Platform",
+        "Anthos Service Mesh",
+        "GitHub Actions",
+        "Google Kubernetes Engine (GKE)",
+        "Helm",
+        "Istio",
+        "Terraform",
+        "UNIX shell scripting"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltpj16pwoy737zrlsp_en",
+      "posted": "2026-12-16T11:22:58.138Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltpzp0x7knp1ve93mr",
+      "title": "Site Reliability Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Site Reliability Engineering",
+        "CI/CD",
+        "Kubernetes",
+        "Docker"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltpzp0x7knp1ve93mr_en",
+      "posted": "2026-12-16T11:22:57.049Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltgqnfgn1egjd59fh8",
+      "title": "Lead Python Developer (Fintech)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Data",
+        "Pandas",
+        "Python",
+        "T-SQL",
+        "CI/CD",
+        "Git",
+        "Linux",
+        "Microsoft SQL Server"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltgqnfgn1egjd59fh8_en",
+      "posted": "2026-12-16T11:22:56.129Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltkxt89e70i4c3c80s",
+      "title": "Senior Azure Cloud Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Microsoft Azure"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltkxt89e70i4c3c80s_en",
+      "posted": "2026-12-16T11:22:55.896Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blthtdjk8c0ohfwpb0h",
+      "title": "Senior GCP DevOps Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Google Cloud Platform",
+        "Anthos Service Mesh",
+        "GitHub Actions",
+        "Google Kubernetes Engine (GKE)",
+        "Helm",
+        "Istio",
+        "Terraform",
+        "UNIX shell scripting"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blthtdjk8c0ohfwpb0h_en",
+      "posted": "2026-12-16T11:22:55.684Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltlip61ay6dr79pz43",
+      "title": "Senior Platform Engineer - Generative AI",
+      "location": "Poland (remote)",
+      "tags": [
+        "Generative AI Operations",
+        "Amazon Web Services",
+        "Python",
+        "CI/CD",
+        "Amazon Bedrock AgentCore",
+        "LangGraph"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltlip61ay6dr79pz43_en",
+      "posted": "2026-12-16T11:22:54.410Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt27bpcs8bkj9bpo1d",
+      "title": "Principal DevOps/MLOps Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Data DevOps"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt27bpcs8bkj9bpo1d_en",
+      "posted": "2026-12-16T11:22:54.379Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltscrcs57wk1jcxb5n",
+      "title": "DevOps Team Lead",
+      "location": "Poland (remote)",
+      "tags": [
+        "Microsoft Azure",
+        "Docker",
+        "Kubernetes",
+        "Python",
+        "Terraform",
+        "Databricks",
+        "MLOps",
+        "Microsoft Fabric"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltscrcs57wk1jcxb5n_en",
+      "posted": "2026-12-16T11:22:54.274Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltricgx6moreu3l0zf",
+      "title": "Shopify Technical Lead",
+      "location": "Poland (remote)",
+      "tags": [
+        "Shopify",
+        "Shopify APIs",
+        "Shopify Functions",
+        "Shopify Liquid"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltricgx6moreu3l0zf_en",
+      "posted": "2026-12-16T11:22:53.315Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt0tlqzgst1tcwyor8",
+      "title": "Solution Architect",
+      "location": "Serbia, Croatia, Montenegro (remote)",
+      "tags": [
+        "Solution Architecture"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt0tlqzgst1tcwyor8_en",
+      "posted": "2026-12-16T11:22:53.157Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltwhkfdahwz991bbk1",
+      "title": "Senior DevOps Engineer - Web Infrastructure & CDN",
+      "location": "Poland (remote)",
+      "tags": [
+        "Networks & Telecommunication"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltwhkfdahwz991bbk1_en",
+      "posted": "2026-12-16T11:22:51.837Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltce99bd427bf423c0",
+      "title": "Senior Cloud Native Developer (Python & AI)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Cloud Native Development"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltce99bd427bf423c0_en",
+      "posted": "2026-12-16T11:22:46.581Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "bltk0hxjj2pzg55g353",
       "title": "EPAM - Senior Liferay Full Stack Developer",
       "location": "Ukraine (remote)",
@@ -85,6 +363,66 @@
       "url": "https://careers.epam.com/en/vacancy/bltk0hxjj2pzg55g353_en",
       "posted": "2026-12-14T13:31:28.040Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "bltn84zl2klj3gfdmk2",
+      "title": "Backend Engineer, Memory Integration",
+      "location": "Portugal (remote)",
+      "tags": [
+        "Python.AI",
+        "Python",
+        "Amazon Bedrock AgentCore",
+        "Amazon Web Services",
+        "LangGraph",
+        "FastMCP"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltn84zl2klj3gfdmk2_en",
+      "posted": "2026-12-14T07:00:53.542Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltog649ozqgktocfjp",
+      "title": "Senior AI Engineer",
+      "location": "Portugal (remote)",
+      "tags": [
+        "AI Solution Engineering",
+        "AT/Generative AI",
+        "Data Modeling",
+        "Large Language Models (LLM)",
+        "Machine Learning Engineering",
+        "Python",
+        "TypeScript",
+        "(Re)Insurance Underwriting Operations"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltog649ozqgktocfjp_en",
+      "posted": "2026-12-14T07:00:50.490Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltf3zyldjrzk6olf81",
+      "title": "Backend Engineer — A2A Integration",
+      "location": "Portugal (remote)",
+      "tags": [
+        "AI Solution Engineering",
+        "Python",
+        "Amazon Bedrock AgentCore",
+        "Amazon Web Services",
+        "OpenTelemetry (OTel)"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltf3zyldjrzk6olf81_en",
+      "posted": "2026-12-14T06:30:39.222Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltlqbut415r8k3yjex",
+      "title": "AI Software Engineer",
+      "location": "Portugal (remote)",
+      "tags": [
+        "AI Solution Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltlqbut415r8k3yjex_en",
+      "posted": "2026-12-10T15:07:27.420Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "blt9azpr9ck64lxigk4",
@@ -259,6 +597,54 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltfuun168yb6pyy1lp",
+      "title": "Lead AI Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "AI Solution Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltfuun168yb6pyy1lp_en",
+      "posted": "2026-11-25T14:34:54.338Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltwpb7wu3ynnxvq15i",
+      "title": "Senior AI Platform Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "AI Solution Engineering",
+        "Large Language Models (LLM)",
+        "RAG Applications Development",
+        "AWS Lambda",
+        "LLMOps"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltwpb7wu3ynnxvq15i_en",
+      "posted": "2026-11-25T14:34:53.685Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltkjn2mznpp3oevvyv",
+      "title": "Senior Platform Engineer (Azure Infrastructure)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Data DevOps"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltkjn2mznpp3oevvyv_en",
+      "posted": "2026-11-25T14:34:52.622Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltlms9v7gvgku923nz",
+      "title": "Senior AI-Native Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "AI Native Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltlms9v7gvgku923nz_en",
+      "posted": "2026-11-25T14:34:52.601Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "blt0hojc1ajxxi0mxhw",
       "title": "Senior AI Solution Engineer",
       "location": "Ukraine (remote)",
@@ -290,6 +676,22 @@
       "url": "https://careers.epam.com/en/vacancy/bltaa0tqt99it92brrb_en",
       "posted": "2026-11-24T13:13:51.389Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "bltj89e5f6asth4sp2e",
+      "title": "Mobile Architect",
+      "location": "Poland (remote)",
+      "tags": [
+        "Solution Architecture",
+        "Application Architecture",
+        "Architecture Design",
+        "Mobile Native",
+        "React Native",
+        "Flutter"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltj89e5f6asth4sp2e_en",
+      "posted": "2026-11-24T12:57:45.466Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "bltnolfkqg73ioiaie2",
@@ -391,7 +793,7 @@
     {
       "slug": "blt08rdnph411poyglj",
       "title": "Lead DevOps Engineer",
-      "location": "Ukraine (remote)",
+      "location": "Armenia, Georgia, Kazakhstan, Ukraine, Uzbekistan (remote)",
       "tags": [
         "Microsoft Azure",
         "Azure DevOps",
@@ -409,7 +811,7 @@
     {
       "slug": "bltn5dqlcgmgfiwf31p",
       "title": "Lead DevOps Engineer",
-      "location": "Ukraine (remote)",
+      "location": "Armenia, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Belarus (remote)",
       "tags": [
         "DevOps",
         "Ansible",
@@ -424,7 +826,7 @@
     {
       "slug": "blt51aq1wayynn54m6y",
       "title": "Lead DevOps Engineer (Azure & .NET Ecosystem)",
-      "location": "Ukraine (remote)",
+      "location": "Armenia, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Uzbekistan (remote)",
       "tags": [
         "Microsoft Azure",
         ".NET",
@@ -442,7 +844,7 @@
     {
       "slug": "bltnu0s5yjywsns7xns",
       "title": "Senior DevOps Engineer (DHDP)",
-      "location": "Ukraine (remote)",
+      "location": "Armenia, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Uzbekistan (remote)",
       "tags": [
         "Data DevOps",
         "Azure Data Services",
@@ -1167,6 +1569,22 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "blt6vb6d4e4g7c8qqhm",
+      "title": "Senior Cloud Engineer",
+      "location": "Ukraine (remote)",
+      "tags": [
+        "Networks & Telecommunication",
+        "Azure Networking",
+        "Microsoft Azure",
+        "Jenkins",
+        "Network Administration",
+        "Terraform"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt6vb6d4e4g7c8qqhm_en",
+      "posted": "2026-11-17T07:28:51.029Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "bltqd4ke788kxr9yjca",
       "title": "Senior GenAI/AI Backend Engineer",
       "location": "Ukraine (remote)",
@@ -1687,6 +2105,216 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltgnmq3tuf6o2epq0z",
+      "title": "Senior DevOps / Platform Engineer - AI Agent Platform",
+      "location": "Poland (remote)",
+      "tags": [
+        "Generative AI Operations",
+        "Amazon Web Services",
+        "CI/CD",
+        "Docker",
+        "Python",
+        "Amazon Bedrock AgentCore",
+        "LangGraph"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltgnmq3tuf6o2epq0z_en",
+      "posted": "2026-11-09T06:30:09.399Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blta3qawxywg3qdl553",
+      "title": "Senior DevOps / Platform Engineer - AI Agent Platform",
+      "location": "Poland (remote)",
+      "tags": [
+        "Generative AI Operations",
+        "Amazon Web Services",
+        "CI/CD",
+        "Docker",
+        "Python",
+        "Amazon Bedrock AgentCore",
+        "LangGraph"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blta3qawxywg3qdl553_en",
+      "posted": "2026-11-09T06:30:03.144Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt6971511f5e0956fd",
+      "title": "Lead Cloud Native Developer (Python & AI)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Cloud Native Development"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt6971511f5e0956fd_en",
+      "posted": "2026-11-06T16:50:01.981Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt9n4gpl6k1c929n8m",
+      "title": "Lead Cloud Native Developer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Cloud Native Development",
+        "AWS Lambda",
+        "Amazon API Gateway",
+        "Amazon Connect",
+        "Python"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt9n4gpl6k1c929n8m_en",
+      "posted": "2026-11-06T16:50:00.937Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltb3sk97hm9slaufoh",
+      "title": "Senior Python Engineer — MCP Protocol & Tool Integration",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.AI",
+        "Python",
+        "Model Context Protocol",
+        "AWS Lambda",
+        "FastMCP",
+        "LangGraph",
+        "Amazon Bedrock AgentCore"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltb3sk97hm9slaufoh_en",
+      "posted": "2026-11-06T16:50:00.571Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blteg1vwn7zkofj1vpy",
+      "title": "Senior Python / LangGraph Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Core",
+        "AsyncIO",
+        "LangGraph",
+        "OpenTelemetry",
+        "Python",
+        "Amazon Web Services",
+        "AWS Bedrock",
+        "LangSmith"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blteg1vwn7zkofj1vpy_en",
+      "posted": "2026-11-06T16:49:58.394Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blts6nmmsj4aryapqg2",
+      "title": "Solution Architect — Core ML Frameworks, Kernels & Performance",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "Solution Architecture"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blts6nmmsj4aryapqg2_en",
+      "posted": "2026-11-06T16:49:57.178Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltcfd1c7213077f139",
+      "title": "Senior DevOps Engineer",
+      "location": "Croatia (remote)",
+      "tags": [
+        "DevOps",
+        "DEVOPS AWS",
+        "Azure DevOps"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltcfd1c7213077f139_en",
+      "posted": "2026-11-06T16:49:56.836Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltdc8126ddc225ef5e",
+      "title": "Lead Platform Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Platform Engineering",
+        "Docker",
+        "Kubernetes",
+        "Scripting Languages",
+        "Infrastructure as Code development and maintenance"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltdc8126ddc225ef5e_en",
+      "posted": "2026-11-06T16:49:56.508Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt7lyoqkbl32at8hea",
+      "title": "Senior AI Solutions Engineer with Python",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Core",
+        "AI",
+        "Python",
+        "Large Language Models (LLM)",
+        "LangChain",
+        "Agentic Workflows",
+        "Amazon Web Services",
+        "Microsoft Azure"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt7lyoqkbl32at8hea_en",
+      "posted": "2026-11-06T16:49:55.860Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltc7bf4fc431b81f6f",
+      "title": "Senior Python Developer (with GenAI)",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "Python.Core"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltc7bf4fc431b81f6f_en",
+      "posted": "2026-11-06T16:49:55.817Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt6fmlv5p150fato8z",
+      "title": "Senior JavaScript/Full-Stack Developer (React & Node.js) with Python and AI Experience",
+      "location": "Croatia (remote)",
+      "tags": [
+        "JavaScript (Fullstack)"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt6fmlv5p150fato8z_en",
+      "posted": "2026-11-06T07:42:26.365Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltpofrb8xkdwo8sas8",
+      "title": "Azure Systems Architect",
+      "location": "Serbia, Montenegro, Croatia (remote)",
+      "tags": [
+        "Systems Architecture"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltpofrb8xkdwo8sas8_en",
+      "posted": "2026-11-06T07:42:24.344Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltk59o5fav6i2zab7w",
+      "title": "Senior Python Engineer",
+      "location": "Croatia (remote)",
+      "tags": [
+        "Python.Core",
+        "Python"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltk59o5fav6i2zab7w_en",
+      "posted": "2026-11-06T07:42:23.090Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltqfr2g982v6b4uzki",
+      "title": "Shopify Solution Architect",
+      "location": "Poland (remote)",
+      "tags": [
+        "Solution Architecture",
+        "Shopify",
+        "Shopify GraphQL Admin API"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltqfr2g982v6b4uzki_en",
+      "posted": "2026-11-05T09:49:46.096Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "blt42r24jkl2twvua4y",
       "title": "Lead Shopify Software Engineer",
       "location": "Ukraine (remote)",
@@ -1714,6 +2342,23 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltg6s29v0ipykm0rsh",
+      "title": "Lead Forward Deployed Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Process Engineering",
+        "Google Gemini Enterprise",
+        "n8n",
+        "Architecture Design",
+        "Client Communication",
+        "Solution Architecture",
+        "UIPath"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltg6s29v0ipykm0rsh_en",
+      "posted": "2026-10-29T15:15:28.563Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "bltvk447ogn8rsql22e",
       "title": "Lead Forward Deployed Engineer",
       "location": "Ukraine (remote)",
@@ -1723,6 +2368,24 @@
       "url": "https://careers.epam.com/en/vacancy/bltvk447ogn8rsql22e_en",
       "posted": "2026-10-29T14:33:44.712Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "bltd8s3ni5vs982rgvb",
+      "title": "Lead Site Observability Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Site Reliability Engineering",
+        "Logging",
+        "Monitoring and Observability",
+        "Monitoring tools",
+        "OpenTelemetry",
+        "Elasticsearch",
+        "Grafana",
+        "Kubernetes"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltd8s3ni5vs982rgvb_en",
+      "posted": "2026-10-29T14:11:41.181Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "bltxxarc8lvr675noh4",
@@ -1836,6 +2499,24 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltiktewzayfurxpir4",
+      "title": "Senior Full Stack Engineer (Python + React + SQL)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Core",
+        "Amazon Web Services",
+        "FastAPI",
+        "JavaScript",
+        "NoSQL Databases",
+        "Python",
+        "ReactJS",
+        "SQL"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltiktewzayfurxpir4_en",
+      "posted": "2026-10-15T11:52:55.452Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "bltxqjek872ie2o8xbi",
       "title": "Lead Shopify Software Engineer",
       "location": "Ukraine (remote)",
@@ -1926,6 +2607,229 @@
       "url": "https://careers.epam.com/en/vacancy/bltxuc7lznna494ifzd_en",
       "posted": "2026-10-02T12:32:41.390Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "blt31w2qmbgrp27gnkk",
+      "title": "Python Technical Lead",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "Python.Core"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt31w2qmbgrp27gnkk_en",
+      "posted": "2026-10-02T12:22:16.469Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt694r4nrqzjd4l0ll",
+      "title": "Senior Full-stack Developer (Databricks, Python/FastAPI)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Web",
+        "FastAPI",
+        "JavaScript",
+        "Python",
+        "Python Web Development",
+        "SQL",
+        "Anthropic Claude",
+        "Databricks"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt694r4nrqzjd4l0ll_en",
+      "posted": "2026-09-29T14:25:45.905Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltxsc7wyw085f2sifu",
+      "title": "Lead Observability Engineer (New Relic)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Site Reliability Engineering",
+        "New Relic",
+        "OpenTelemetry",
+        "Terraform",
+        "Amazon CloudWatch",
+        "Amazon Bedrock AgentCore",
+        "Amazon Web Services"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltxsc7wyw085f2sifu_en",
+      "posted": "2026-09-29T14:25:45.753Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt78lf3yjzaj3zr2k6",
+      "title": "Senior Full-stack Developer - Python/FastAPI & React/TypeScript",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Web",
+        "FastAPI",
+        "JavaScript",
+        "Python",
+        "Python Web Development",
+        "SQL",
+        "Anthropic Claude",
+        "Databricks"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt78lf3yjzaj3zr2k6_en",
+      "posted": "2026-09-29T14:25:45.335Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blte330f02d457879ee",
+      "title": "Software Architect",
+      "location": "Poland (remote)",
+      "tags": [
+        "Solution Architecture",
+        "Java",
+        ".NET",
+        "Microservice Architecture Style"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blte330f02d457879ee_en",
+      "posted": "2026-09-29T14:25:45.157Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blttme6tbd54nsit3x9",
+      "title": "Generative AI Operations Engineer (GenAI Ops)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Generative AI Operations"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blttme6tbd54nsit3x9_en",
+      "posted": "2026-09-29T14:25:44.483Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt0mqbpm21s1pbhsc9",
+      "title": "Senior Full-stack Developer (Python/FastAPI, React/TypeScript)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Web",
+        "FastAPI",
+        "JavaScript",
+        "Python",
+        "Python Web Development",
+        "SQL",
+        "Anthropic Claude",
+        "Databricks"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt0mqbpm21s1pbhsc9_en",
+      "posted": "2026-09-29T14:25:44.444Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltcmvjtue06ljkqkas",
+      "title": "Senior Full-stack Developer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Web",
+        "FastAPI",
+        "JavaScript",
+        "Python",
+        "Python Web Development",
+        "SQL",
+        "Anthropic Claude",
+        "Databricks"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltcmvjtue06ljkqkas_en",
+      "posted": "2026-09-29T14:25:43.860Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltnwle3m2wg0rtdgw8",
+      "title": "Lead Azure Cloud Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Microsoft Azure"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltnwle3m2wg0rtdgw8_en",
+      "posted": "2026-09-29T14:25:43.777Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltp1xa9he347gsfcf3",
+      "title": "Senior Full-stack Developer, Python/FastAPI, React & SQL",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Web",
+        "FastAPI",
+        "JavaScript",
+        "Python",
+        "Python Web Development",
+        "SQL",
+        "Anthropic Claude",
+        "Databricks"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltp1xa9he347gsfcf3_en",
+      "posted": "2026-09-29T14:25:40.181Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltz41l4nzq7pu5d31w",
+      "title": "Senior Full-stack Developer (PostgreSQL, OpenSearch, Databricks)",
+      "location": "Poland (remote)",
+      "tags": [
+        "Python.Web",
+        "FastAPI",
+        "JavaScript",
+        "Python",
+        "Python Web Development",
+        "SQL",
+        "Anthropic Claude",
+        "Databricks"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltz41l4nzq7pu5d31w_en",
+      "posted": "2026-09-29T14:25:39.721Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt4adbb859a88c2b86",
+      "title": "Solution Architect",
+      "location": "Poland (remote)",
+      "tags": [
+        "Solution Architecture",
+        "Amazon Web Services"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt4adbb859a88c2b86_en",
+      "posted": "2026-09-29T14:25:39.227Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltnhzfzov92001hjxj",
+      "title": "Lead Azure Cloud Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Microsoft Azure"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltnhzfzov92001hjxj_en",
+      "posted": "2026-09-29T14:25:37.802Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "blt1ufdu28rrt9xs8l2",
+      "title": "Senior Mobile DevOps Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "DevOps",
+        "Mobile Cloud"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt1ufdu28rrt9xs8l2_en",
+      "posted": "2026-09-29T13:28:14.084Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltlw8bg1zrfo9pnlff",
+      "title": "Senior Platform Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Generative AI Operations",
+        "Amazon Web Services",
+        "Amazon Bedrock AgentCore",
+        "Python",
+        "Attribute-based Access Control",
+        "Amazon DynamoDB"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltlw8bg1zrfo9pnlff_en",
+      "posted": "2026-09-29T13:28:11.317Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "blt8h8snhjcjxvloaue",
@@ -2048,6 +2952,17 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltgn7nxcoy41dmsshl",
+      "title": "Lead AI Engineer",
+      "location": "Slovakia (remote)",
+      "tags": [
+        "AI Solution Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltgn7nxcoy41dmsshl_en",
+      "posted": "2026-09-29T08:31:37.005Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "blt2e9d3e435a6dc792",
       "title": "Python Development Lead",
       "location": "Ukraine (remote)",
@@ -2156,6 +3071,51 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltyuikw3610idey8re",
+      "title": "Senior/Lead AI/ML Performance Engineer",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "AI Solution Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltyuikw3610idey8re_en",
+      "posted": "2026-09-29T08:31:32.983Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltvaw2ksnpa6gthbzf",
+      "title": "AI Software Engineer",
+      "location": "Slovakia (remote)",
+      "tags": [
+        "AI Solution Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltvaw2ksnpa6gthbzf_en",
+      "posted": "2026-09-29T08:31:32.156Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltd7f33ad821d44a33",
+      "title": "Lead MLOps Engineer",
+      "location": "Czech Republic (remote)",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltd7f33ad821d44a33_en",
+      "posted": "2026-09-29T08:31:31.928Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltlmpxme63fxu2u7ph",
+      "title": "Cloudflare Developer Platform Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "On-Premise and Hybrid Cloud Infrastructure",
+        "CloudFlare"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltlmpxme63fxu2u7ph_en",
+      "posted": "2026-09-29T08:31:31.833Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "bltnxm6a5ik8iknwlrv",
       "title": "Senior Full-stack .NET Engineer (Angular/React)",
       "location": "Ukraine (remote)",
@@ -2182,6 +3142,17 @@
       "url": "https://careers.epam.com/en/vacancy/blt716e387759f882e1_en",
       "posted": "2026-09-29T08:31:30.964Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "bltcjzeca484ucrmt5b",
+      "title": "Senior ML/Evaluation Engineer",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "AI Native Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltcjzeca484ucrmt5b_en",
+      "posted": "2026-09-29T08:31:30.954Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "bltssbh2xxw7z5wm6tc",
@@ -2249,7 +3220,7 @@
     {
       "slug": "bltrjnjqfnky5mrqvst",
       "title": "Lead DevOps Engineer",
-      "location": "Ukraine (remote)",
+      "location": "Armenia, Georgia, Kazakhstan, Ukraine, Uzbekistan (remote)",
       "tags": [
         "Microsoft Azure",
         "Azure DevOps",
@@ -2287,6 +3258,17 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "blto8hf8y4ava0tswqa",
+      "title": "Senior AWS Cloud DevOps Engineer",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blto8hf8y4ava0tswqa_en",
+      "posted": "2026-09-29T08:31:27.421Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "blt2c4a50ebd6fbae47",
       "title": "Multicloud Systems Architect (Azure, GCP, AWS)",
       "location": "Ukraine (remote)",
@@ -2296,6 +3278,18 @@
       "url": "https://careers.epam.com/en/vacancy/blt2c4a50ebd6fbae47_en",
       "posted": "2026-09-29T08:31:25.861Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "bltr3v900lrj07wgq26",
+      "title": "Senior Mobile DevOps Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "DevOps",
+        "Mobile Cloud"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltr3v900lrj07wgq26_en",
+      "posted": "2026-09-29T08:31:25.664Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "bltvvxdzf72zfuuzkte",
@@ -2323,6 +3317,17 @@
       "url": "https://careers.epam.com/en/vacancy/bltd0ac31e972ef4fbc_en",
       "posted": "2026-09-29T08:31:23.302Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "blthsol8oy7ekfvmiqp",
+      "title": "Lead AI Engineer",
+      "location": "Czech Republic (remote)",
+      "tags": [
+        "AI Solution Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blthsol8oy7ekfvmiqp_en",
+      "posted": "2026-09-29T08:31:23.074Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "blt7qgc368e3ere4drz",
@@ -2420,6 +3425,24 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "blt5x9qp4mk13eox1xo",
+      "title": "Senior AI Engineer (AWS, ML/LLMOps, Generative AI)",
+      "location": "Ukraine (remote)",
+      "tags": [
+        "AI Solution Engineering",
+        "AI and ML Ops",
+        "Amazon Web Services",
+        "Machine Learning Engineering",
+        "PyTorch",
+        "Python",
+        "TensorFlow",
+        "AWS Lambda"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt5x9qp4mk13eox1xo_en",
+      "posted": "2026-09-29T08:31:17.875Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "blt98e2624d5f27ccc8",
       "title": "Data DevOps Engineer with Azure, Databricks [Senior/Lead]",
       "location": "Ukraine (remote)",
@@ -2514,6 +3537,17 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltyyiepfu3wom798u8",
+      "title": "Senior Site Reliability Engineer",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "Site Reliability Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltyyiepfu3wom798u8_en",
+      "posted": "2026-09-29T08:31:13.756Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "bltab15f74cc6d4c449",
       "title": "Multicloud Systems Architect (Azure, GCP, AWS)",
       "location": "Ukraine (remote)",
@@ -2556,7 +3590,7 @@
     {
       "slug": "bltdp1cwq6uvdoq574c",
       "title": "Lead DevOps Engineer",
-      "location": "Ukraine (remote)",
+      "location": "Armenia, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Belarus (remote)",
       "tags": [
         "DevOps",
         "Ansible",
@@ -2567,6 +3601,17 @@
       "url": "https://careers.epam.com/en/vacancy/bltdp1cwq6uvdoq574c_en",
       "posted": "2026-09-29T08:31:12.163Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "bltjcr9rqa6pl71k7bu",
+      "title": "Cloud DevOps Engineer (GCP)",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltjcr9rqa6pl71k7bu_en",
+      "posted": "2026-09-29T08:31:09.989Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "blta0x5t5t201ja2u4n",
@@ -2621,6 +3666,17 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltg85ekcdvvipuc2zx",
+      "title": "Chief Forward Deployed Engineer",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "AI Native Engineering"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltg85ekcdvvipuc2zx_en",
+      "posted": "2026-09-29T08:31:05.450Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "blthyd3gq6iq478ndqp",
       "title": "Senior Systems Architect (Azure)",
       "location": "Ukraine (remote)",
@@ -2653,6 +3709,28 @@
       "url": "https://careers.epam.com/en/vacancy/bltgt2hvsp8ymqhdr0m_en",
       "posted": "2026-09-29T08:31:05.112Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "bltvzxouihfpl5g08e9",
+      "title": "Senior AI Solutions Engineer with Python",
+      "location": "Czech Republic (remote)",
+      "tags": [
+        "Python.AI"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltvzxouihfpl5g08e9_en",
+      "posted": "2026-09-29T08:31:04.336Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
+      "slug": "bltgi3lcz6vvol2nau0",
+      "title": "Generative AI Systems Architect",
+      "location": "Poland (remote)",
+      "tags": [
+        "Generative AI Operations"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltgi3lcz6vvol2nau0_en",
+      "posted": "2026-09-29T08:31:04.288Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "blt8mod9fpf1sl1voan",
@@ -2700,6 +3778,17 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "blt7iklouk0t1q9oiox",
+      "title": "Azure Systems Architect",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "Microsoft Azure"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt7iklouk0t1q9oiox_en",
+      "posted": "2026-09-29T08:31:01.783Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "bltxjv3f5r67tmhbonh",
       "title": "AI Engineer",
       "location": "Ukraine (remote)",
@@ -2709,6 +3798,22 @@
       "url": "https://careers.epam.com/en/vacancy/bltxjv3f5r67tmhbonh_en",
       "posted": "2026-09-29T08:31:00.981Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "blt1yyjflflsb9sbwry",
+      "title": "Senior AI Engineer",
+      "location": "Ukraine (remote)",
+      "tags": [
+        "Data Software Engineering",
+        "FastAPI",
+        "Python.Core",
+        "Streamlit",
+        "Large Language Models (LLM)",
+        "APIs and Integration"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt1yyjflflsb9sbwry_en",
+      "posted": "2026-09-29T08:31:00.338Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "bltyc1f4uwppnpuhu9n",
@@ -2722,6 +3827,17 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "bltgdzr3mtokp9g0vyd",
+      "title": "Senior Azure Cloud DevOps Engineer",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltgdzr3mtokp9g0vyd_en",
+      "posted": "2026-09-29T08:30:59.707Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "bltn24mquv9wslzly0x",
       "title": "Senior AI Engineer",
       "location": "Ukraine (remote)",
@@ -2731,6 +3847,22 @@
       "url": "https://careers.epam.com/en/vacancy/bltn24mquv9wslzly0x_en",
       "posted": "2026-09-29T08:30:58.978Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "blt0h2pvlbl1a2itesn",
+      "title": "Senior Platform Engineer",
+      "location": "Poland (remote)",
+      "tags": [
+        "Generative AI Operations",
+        "Amazon Web Services",
+        "Amazon Bedrock AgentCore",
+        "Python",
+        "Attribute-based Access Control",
+        "Amazon DynamoDB"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt0h2pvlbl1a2itesn_en",
+      "posted": "2026-09-29T08:30:58.303Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "bltk9b8phzqzqduajke",
@@ -2799,6 +3931,17 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
+      "slug": "blt5ajf04uasrar5yj8",
+      "title": "Senior Optimization / Algorithms Engineer",
+      "location": "Czech Republic, Slovakia (remote)",
+      "tags": [
+        "Python.Core"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt5ajf04uasrar5yj8_en",
+      "posted": "2026-09-29T08:30:54.865Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
+    },
+    {
       "slug": "blt8wzerfnjjs7fr5ee",
       "title": "Senior Azure Cloud & Data DevOps Engineer",
       "location": "Ukraine (remote)",
@@ -2829,6 +3972,21 @@
       "url": "https://careers.epam.com/en/vacancy/bltffbj7pvi1i6amwej_en",
       "posted": "2026-09-29T08:30:52.858Z",
       "firstSeen": "2026-12-25T13:15:53Z"
+    },
+    {
+      "slug": "bltlfwixsyo0j20sx0p",
+      "title": "Senior Platform Engineer — Agent Gateway Lead",
+      "location": "Portugal (remote)",
+      "tags": [
+        "Python.AI",
+        "Python",
+        "Amazon Bedrock AgentCore",
+        "OAuth2",
+        "Model Context Protocol"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltlfwixsyo0j20sx0p_en",
+      "posted": "2026-09-29T08:30:52.345Z",
+      "firstSeen": "2026-12-25T13:20:04Z"
     },
     {
       "slug": "bltmmlp6ycnpcc2ozg7",
