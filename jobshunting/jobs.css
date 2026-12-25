@@ -60,3 +60,27 @@ h1 { margin: 0 0 8px; font-size: 2rem; font-weight: 700; letter-spacing: .02em; 
 #status { margin-top: 24px; color: var(--wall-dim); }
 footer { margin-top: 40px; font-size: .9rem; }
 footer a { color: var(--wall-dim); }
+
+.job-head { display: flex; align-items: flex-start; gap: 8px; }
+.job-text { flex: 1; min-width: 0; }
+.actions { display: flex; gap: 2px; flex-shrink: 0; }
+.act {
+  width: 28px; height: 28px; padding: 0; font: inherit; font-size: 1rem; line-height: 1; color: #5a4e3c;
+  background: none; border: 1px solid transparent; border-radius: 6px; cursor: pointer;
+}
+.act:hover, .act:focus-visible { border-color: rgba(28, 23, 18, .35); color: var(--ink); }
+.act.on { color: #2f6b1f; }
+.act-text {
+  margin: 8px 8px 0 0; padding: 4px 10px; font: inherit; font-size: .8rem; color: var(--ink);
+  background: none; border: 1px solid rgba(28, 23, 18, .35); border-radius: 6px; cursor: pointer;
+}
+.act-text:hover, .act-text:focus-visible { background: rgba(28, 23, 18, .08); }
+
+.job.starred { margin: 0 -10px; padding-left: 7px; padding-right: 10px; background: #cfe6b8; border-left: 3px solid #3f7d2c; }
+.job.dismissed { opacity: .55; }
+
+.note { margin: 8px 0 0; padding: 6px 10px; font-size: .85rem; white-space: pre-wrap; overflow-wrap: anywhere; background: rgba(28, 23, 18, .07); border-radius: 6px; }
+.note-edit textarea {
+  display: block; width: 100%; margin-top: 8px; padding: 8px; font: inherit; font-size: .85rem; color: var(--ink);
+  background: #f4ecd6; border: 1px solid rgba(28, 23, 18, .35); border-radius: 6px; resize: vertical;
+}
