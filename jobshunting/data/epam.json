@@ -2,7 +2,7 @@
   "id": "epam",
   "company": "EPAM",
   "careersUrl": "https://careers.epam.com/en/jobs/ukraine?vacancy_type=remote",
-  "checkedAt": "2026-12-28T07:51:10Z",
+  "checkedAt": "2026-12-29T07:51:23Z",
   "jobs": [
     {
       "slug": "bltrseyrkndsjo8zpje",
@@ -821,42 +821,6 @@
       ],
       "url": "https://careers.epam.com/en/vacancy/bltn5dqlcgmgfiwf31p_en",
       "posted": "2026-11-20T10:05:17.781Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "blt51aq1wayynn54m6y",
-      "title": "Lead DevOps Engineer (Azure & .NET Ecosystem)",
-      "location": "Armenia, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Uzbekistan (remote)",
-      "tags": [
-        "Microsoft Azure",
-        ".NET",
-        "Azure API Management",
-        "Azure DevOps",
-        "Azure Functions",
-        "Azure Virtual Machines",
-        "CI/CD",
-        "API Gateways"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/blt51aq1wayynn54m6y_en",
-      "posted": "2026-11-20T10:05:07.429Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "bltnu0s5yjywsns7xns",
-      "title": "Senior DevOps Engineer (DHDP)",
-      "location": "Armenia, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Uzbekistan (remote)",
-      "tags": [
-        "Data DevOps",
-        "Azure Data Services",
-        "Azure Databricks",
-        "Azure Key Vault",
-        "Data Governance",
-        "Databricks Asset Bundles",
-        "Microsoft Azure",
-        "Microsoft Entra ID"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltnu0s5yjywsns7xns_en",
-      "posted": "2026-11-20T10:05:02.858Z",
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
