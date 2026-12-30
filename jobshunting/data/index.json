@@ -24,6 +24,11 @@
       "id": "nix",
       "name": "N-iX",
       "careersUrl": "https://careers.n-ix.com/jobs/"
+    },
+    {
+      "id": "dou",
+      "name": "DOU",
+      "careersUrl": "https://jobs.dou.ua/vacancies/"
     }
   ]
 }

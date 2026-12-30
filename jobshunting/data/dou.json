@@ -1,0 +1,688 @@
+{
+  "id": "dou",
+  "company": "DOU",
+  "careersUrl": "https://jobs.dou.ua/vacancies/",
+  "checkedAt": "2026-12-30T18:46:32Z",
+  "jobs": [
+    {
+      "slug": "383967",
+      "title": "Principal Site Reliability Engineer (GCP) @ Solid Software",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "DevOps",
+        "GCP"
+      ],
+      "url": "https://jobs.dou.ua/companies/solid-software/vacancies/383967/",
+      "posted": "2026-12-30T16:19:56Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383958",
+      "title": "Software Engineer (C#/.NET+ DevOps) @ Reenbit",
+      "location": "Львів, віддалено",
+      "tags": [
+        "DevOps",
+        ".NET"
+      ],
+      "url": "https://jobs.dou.ua/companies/reenbit/vacancies/383958/",
+      "posted": "2026-12-30T15:00:23Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "364458",
+      "title": "Sr Java Developer @ ПУМБ (First Ukrainian International Bank)",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "Java",
+        "$3000–3300"
+      ],
+      "url": "https://jobs.dou.ua/companies/fuib/vacancies/364458/",
+      "posted": "2026-12-30T14:18:46Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "359693",
+      "title": "Full Stack Engineering Internship (AI-First Track) @ StellarsTech",
+      "location": "віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/stellarstech/vacancies/359693/",
+      "posted": "2026-12-30T13:09:37Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383944",
+      "title": "Full Stack Engineer (JS/TS + Node.js) Remote, Location EU/UK @ UITOP",
+      "location": "віддалено",
+      "tags": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "url": "https://jobs.dou.ua/companies/uitop/vacancies/383944/",
+      "posted": "2026-12-30T13:06:59Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383941",
+      "title": "AI Full-Stack Engineer (Creative Tech team) @ HOLYWATER TECH",
+      "location": "Київ, за кордоном, віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/holy-water/vacancies/383941/",
+      "posted": "2026-12-30T12:02:48Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383937",
+      "title": "DevOps Engineer @ Data Science UA",
+      "location": "віддалено",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://jobs.dou.ua/companies/data-science-ua/vacancies/383937/",
+      "posted": "2026-12-30T11:23:33Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "366899",
+      "title": "Node.js Engineer @ Manoris",
+      "location": "Київ, віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/manoris/vacancies/366899/",
+      "posted": "2026-12-30T10:12:07Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383911",
+      "title": "DevSecOps Engineer @ YozmaTech",
+      "location": "віддалено",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://jobs.dou.ua/companies/yozma-tech/vacancies/383911/",
+      "posted": "2026-12-30T07:48:27Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383888",
+      "title": "Junior DevSecOps Engineer (Policy & Governance) @ CAS.AI",
+      "location": "віддалено",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://jobs.dou.ua/companies/cas-ai/vacancies/383888/",
+      "posted": "2026-12-29T14:57:21Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383887",
+      "title": "Product Engineer (Backend first) @ Universe",
+      "location": "віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/universe/vacancies/383887/",
+      "posted": "2026-12-29T14:50:36Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383875",
+      "title": "DevOps Engineer (Lead) @ Reyo Media Cyprus",
+      "location": "віддалено",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://jobs.dou.ua/companies/reyo-media-cyprus/vacancies/383875/",
+      "posted": "2026-12-29T13:10:14Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383874",
+      "title": "Senior Back-end Engineer @ Solvits Solutions",
+      "location": "віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/solvits/vacancies/383874/",
+      "posted": "2026-12-29T13:06:34Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "293199",
+      "title": "Azure DevOps Engineer @ Opinov8",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "DevOps",
+        "Azure"
+      ],
+      "url": "https://jobs.dou.ua/companies/opinov8/vacancies/293199/",
+      "posted": "2026-12-29T08:42:09Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383839",
+      "title": "Full-Stack Engineer (backend-focused) @ BOOSTERS",
+      "location": "віддалено",
+      "tags": [
+        "Golang"
+      ],
+      "url": "https://jobs.dou.ua/companies/boosters/vacancies/383839/",
+      "posted": "2026-12-29T07:55:39Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383822",
+      "title": "Senior Full-Stack Engineer (Node.js) @ UPTARGET",
+      "location": "Черкаси, за кордоном, віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/uptarget-co/vacancies/383822/",
+      "posted": "2026-12-28T15:36:57Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "212362",
+      "title": "DevOps Engineer (Part-time) @ Deviark",
+      "location": "Львів, за кордоном, віддалено",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://jobs.dou.ua/companies/deviark/vacancies/212362/",
+      "posted": "2026-12-28T14:53:19Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "380904",
+      "title": "Full-Stack Developer @ Bitmedia Labs",
+      "location": "Київ, за кордоном, віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/bitmedia-labs/vacancies/380904/",
+      "posted": "2026-12-28T14:29:30Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "381279",
+      "title": "Intern Full Stack Engineer (React + Node) @ Digis",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "Node.js",
+        "React"
+      ],
+      "url": "https://jobs.dou.ua/companies/digis/vacancies/381279/",
+      "posted": "2026-12-28T10:51:06Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "375703",
+      "title": "Senior Cloud Security Engineer (AWS) @ Techstack Ltd",
+      "location": "Київ, Харків, Львів, Вроцлав (Польща), віддалено",
+      "tags": [
+        "DevOps",
+        "AWS"
+      ],
+      "url": "https://jobs.dou.ua/companies/tech-stack/vacancies/375703/",
+      "posted": "2026-12-28T10:27:49Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383767",
+      "title": "DevOps Engineer @ EVOPLAY",
+      "location": "Київ, віддалено",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://jobs.dou.ua/companies/evoplay/vacancies/383767/",
+      "posted": "2026-12-28T09:53:09Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "381248",
+      "title": "Senior DevOps/Infrastructure Engineer @ talanovyti (recruitment agency)",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://jobs.dou.ua/companies/talanovyti-agency/vacancies/381248/",
+      "posted": "2026-12-28T07:27:09Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383732",
+      "title": "Payment Engineering Lead @ Kiss My Apps",
+      "location": "віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/kiss-my-apps/vacancies/383732/",
+      "posted": "2026-12-25T10:04:03Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "370361",
+      "title": "AWS Cloud Engineer @ Zade Space",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "DevOps",
+        "до $2800",
+        "AWS"
+      ],
+      "url": "https://jobs.dou.ua/companies/zade-agency/vacancies/370361/",
+      "posted": "2026-12-24T14:40:37Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383715",
+      "title": "DevOps Engineer in Email Services: Infrastructure (Spacemail) (#1274) @ ZONE3000",
+      "location": "віддалено",
+      "tags": [
+        "DevOps"
+      ],
+      "url": "https://jobs.dou.ua/companies/zone3000/vacancies/383715/",
+      "posted": "2026-12-24T14:37:53Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383698",
+      "title": "Senior Software Engineer (Java) @ Sombra",
+      "location": "Київ, Львів, Івано-Франківськ, віддалено",
+      "tags": [
+        "Java"
+      ],
+      "url": "https://jobs.dou.ua/companies/sombra/vacancies/383698/",
+      "posted": "2026-12-24T12:49:10Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "377366",
+      "title": "Senior Full Stack JS Engineer @ NineTwoThree Studio",
+      "location": "віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/ninetwothree/vacancies/377366/",
+      "posted": "2026-12-24T11:02:09Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383639",
+      "title": "Java Developer @ Playtech",
+      "location": "Київ, віддалено",
+      "tags": [
+        "Java"
+      ],
+      "url": "https://jobs.dou.ua/companies/playtech/vacancies/383639/",
+      "posted": "2026-12-23T15:46:46Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383598",
+      "title": "Senior Node.js Developer (Full-time, 3—4-month contract) @ Phenomenon Studio",
+      "location": "віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/phenomenon-studio/vacancies/383598/",
+      "posted": "2026-12-23T11:49:21Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "357992",
+      "title": "Node.js Engineer (Blockchain experience) @ IdeaSoft.io",
+      "location": "Харків, Лісабон (Португалія), Прага (Чехія), віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/ideasoft-io/vacancies/357992/",
+      "posted": "2026-12-23T09:46:20Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "380599",
+      "title": "Senior Full Stack Engineer (5137) @ Ciklum",
+      "location": "Київ, Львів, віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/ciklum/vacancies/380599/",
+      "posted": "2026-12-22T16:29:50Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383484",
+      "title": "Middle Back-end Engineer (NestJS / Node.js, AI-assisted) @ Devlight",
+      "location": "віддалено",
+      "tags": [
+        "Node.js",
+        "$2000–2200",
+        "NestJS"
+      ],
+      "url": "https://jobs.dou.ua/companies/devlight/vacancies/383484/",
+      "posted": "2026-12-22T12:36:20Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383468",
+      "title": "Senior Go Developer @ Zepuff",
+      "location": "віддалено",
+      "tags": [
+        "Golang",
+        "$4000–6000",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/zepuff/vacancies/383468/",
+      "posted": "2026-12-22T10:36:34Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383467",
+      "title": "Senior Full-Stack Engineer @ FutureMedia",
+      "location": "віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/futuremedia/vacancies/383467/",
+      "posted": "2026-12-22T10:35:34Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383388",
+      "title": "Backend Engineer @ WinWin.Travel",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "Java"
+      ],
+      "url": "https://jobs.dou.ua/companies/winwin-travel/vacancies/383388/",
+      "posted": "2026-12-21T14:12:39Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383366",
+      "title": "Junior Backend Engineer (Java), Clio @ Suntech Innovation",
+      "location": "Київ, за кордоном, віддалено",
+      "tags": [
+        "Java"
+      ],
+      "url": "https://jobs.dou.ua/companies/suntech-innovation/vacancies/383366/",
+      "posted": "2026-12-21T11:31:54Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "380537",
+      "title": "Senior Full-Stack Software Engineer(Python/Java + React) — EU-Based @ Codeminders",
+      "location": "за кордоном",
+      "tags": [
+        "Java",
+        "React"
+      ],
+      "url": "https://jobs.dou.ua/companies/codeminders/vacancies/380537/",
+      "posted": "2026-12-21T10:38:49Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "360423",
+      "title": "Software Engineer (Golang) @ RiseGuide",
+      "location": "Варшава (Польща), віддалено",
+      "tags": [
+        "Golang",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/riseguide/vacancies/360423/",
+      "posted": "2026-12-21T09:32:57Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "373292",
+      "title": "Full-Stack Software Engineer (Java&Kotlin + FE or Mobile) @ CoreWillSoft GmbH",
+      "location": "віддалено",
+      "tags": [
+        "Java",
+        "Kotlin"
+      ],
+      "url": "https://jobs.dou.ua/companies/corewillsoft-gmbh/vacancies/373292/",
+      "posted": "2026-12-21T09:20:05Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "377077",
+      "title": "Senior Full-Stack Engineer (NestJS and React) with Azure (#6021) @ N-iX",
+      "location": "Київ, Львів, Дніпро, Вінниця, Івано-Франківськ, Тернопіль, віддалено",
+      "tags": [
+        "Node.js",
+        "Azure",
+        "React",
+        "NestJS"
+      ],
+      "url": "https://jobs.dou.ua/companies/n-ix/vacancies/377077/",
+      "posted": "2026-12-21T08:07:55Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "377073",
+      "title": "Senior Node.js Backend Engineer (#5988) @ N-iX",
+      "location": "Київ, Львів, Дніпро, Вінниця, Івано-Франківськ, Тернопіль, віддалено",
+      "tags": [
+        "Node.js"
+      ],
+      "url": "https://jobs.dou.ua/companies/n-ix/vacancies/377073/",
+      "posted": "2026-12-21T08:07:44Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383300",
+      "title": "Senior Software Engineer — Payments (Java/Kotlin) (EU based) @ SFox",
+      "location": "віддалено",
+      "tags": [
+        "Java",
+        "Kotlin"
+      ],
+      "url": "https://jobs.dou.ua/companies/sfox/vacancies/383300/",
+      "posted": "2026-12-18T15:07:01Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383291",
+      "title": "Senior Java Full Stack Developer @ Codebridge Technology Inc.",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "Java"
+      ],
+      "url": "https://jobs.dou.ua/companies/codebridge-technology/vacancies/383291/",
+      "posted": "2026-12-18T14:23:20Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383245",
+      "title": "Full Stack Engineer (Java & JavaScript) @ MWDN",
+      "location": "віддалено",
+      "tags": [
+        "Java"
+      ],
+      "url": "https://jobs.dou.ua/companies/mwdn/vacancies/383245/",
+      "posted": "2026-12-18T09:46:02Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383222",
+      "title": "Software Engineer, Back-End (Open Application) @ Superhuman (formerly Grammarly)",
+      "location": "Київ, віддалено",
+      "tags": [
+        "Java"
+      ],
+      "url": "https://jobs.dou.ua/companies/grammarly/vacancies/383222/",
+      "posted": "2026-12-18T07:26:10Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "379695",
+      "title": "Middle Java Engineer @ Patrianna Limited",
+      "location": "віддалено",
+      "tags": [
+        "Java"
+      ],
+      "url": "https://jobs.dou.ua/companies/patrianna/vacancies/379695/",
+      "posted": "2026-12-17T18:15:50Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "383159",
+      "title": "Senior Full-Stack Product Engineer (Java + React) @ Ekreative",
+      "location": "Ukraine, Черкаси, віддалено",
+      "tags": [
+        "Java",
+        "React"
+      ],
+      "url": "https://jobs.dou.ua/companies/ekreative/vacancies/383159/",
+      "posted": "2026-12-17T12:19:43Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "320092",
+      "title": "Senior Full-Stack Engineer (Ruby/JS) @ JustMarkets Tech",
+      "location": "Київ, віддалено",
+      "tags": [
+        "Ruby"
+      ],
+      "url": "https://jobs.dou.ua/companies/justmarkets/vacancies/320092/",
+      "posted": "2026-12-14T15:11:56Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "382750",
+      "title": "Golang Developer (Microservices/Camunda/BPMN) @ Qubit Labs",
+      "location": "віддалено",
+      "tags": [
+        "Golang",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/qubit-labs/vacancies/382750/",
+      "posted": "2026-12-14T09:57:32Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "382717",
+      "title": "Lead Backend Engineer (Card Integrations) @ Solidgate",
+      "location": "Київ, Львів, Варшава (Польща), Нікосія (Кіпр), віддалено",
+      "tags": [
+        "Golang"
+      ],
+      "url": "https://jobs.dou.ua/companies/solidgate/vacancies/382717/",
+      "posted": "2026-12-11T17:43:24Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "379322",
+      "title": "Golang Team Lead @ Infingame",
+      "location": "за кордоном, віддалено",
+      "tags": [
+        "Golang",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/infingame/vacancies/379322/",
+      "posted": "2026-12-10T14:36:43Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "382511",
+      "title": "Senior Backend Developer (.NET / Golang) @ RBI Retail Innovation",
+      "location": "Київ, Рівне, за кордоном, віддалено",
+      "tags": [
+        "Golang",
+        "Go",
+        ".NET"
+      ],
+      "url": "https://jobs.dou.ua/companies/retail-innovation-raiffeisen-bank-international/vacancies/382511/",
+      "posted": "2026-12-10T08:27:03Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "357580",
+      "title": "Software engineer (Go) @ Wizer Inc.",
+      "location": "віддалено",
+      "tags": [
+        "Golang",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/wizer-free-security-awareness-training-company/vacancies/357580/",
+      "posted": "2026-12-09T14:47:47Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "373588",
+      "title": "Back-end Engineer (Go) @ SKELAR",
+      "location": "Київ, Львів, віддалено",
+      "tags": [
+        "Golang",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/skelar/vacancies/373588/",
+      "posted": "2026-12-09T10:50:23Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "371020",
+      "title": "Senior Golang Developer @ Giraffe Software",
+      "location": "за кордоном",
+      "tags": [
+        "Golang",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/giraffe-software/vacancies/371020/",
+      "posted": "2026-12-04T17:30:03Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "381755",
+      "title": "Senior Backend Developer (Go) / Staff Engineer / AI Infrastructure / Agentic Systems @ Razom",
+      "location": "віддалено",
+      "tags": [
+        "Golang",
+        "$8000–12000",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/razom/vacancies/381755/",
+      "posted": "2026-12-02T15:47:06Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "355152",
+      "title": "Strong Middle/Senior Golang Developer @ DATA.BET",
+      "location": "віддалено",
+      "tags": [
+        "Golang",
+        "Go"
+      ],
+      "url": "https://jobs.dou.ua/companies/databet/vacancies/355152/",
+      "posted": "2026-12-02T14:55:32Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "381482",
+      "title": "Back-End Engineer (Chillio) @ Kiss My Apps",
+      "location": "віддалено",
+      "tags": [
+        "Golang"
+      ],
+      "url": "https://jobs.dou.ua/companies/kiss-my-apps/vacancies/381482/",
+      "posted": "2026-11-30T21:48:27Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    },
+    {
+      "slug": "377971",
+      "title": "Senior Backend Engineer (Connectivity) @ Solidgate",
+      "location": "Київ, Львів, Варшава (Польща), віддалено",
+      "tags": [
+        "Golang"
+      ],
+      "url": "https://jobs.dou.ua/companies/solidgate/vacancies/377971/",
+      "posted": "2026-11-30T07:58:00Z",
+      "firstSeen": "2026-12-30T18:46:32Z"
+    }
+  ]
+}
