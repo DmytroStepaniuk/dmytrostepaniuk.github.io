@@ -2,7 +2,7 @@
   "id": "zoolatech",
   "company": "Zoolatech",
   "careersUrl": "https://zoolatech.com/career/vacancies/",
-  "checkedAt": "2026-12-29T07:53:01Z",
+  "checkedAt": "2026-12-30T07:52:52Z",
   "jobs": [
     {
       "slug": "277731",
@@ -73,6 +73,18 @@
       ],
       "url": "https://zoolatech.com/career/vacancies/lead-agentic-ai-engineer-data-science-other-central-europe-272997.html",
       "firstSeen": "2026-12-25T14:26:17Z"
+    },
+    {
+      "slug": "279214",
+      "title": "Lead Full-Stack Engineer (React / Node.js)",
+      "location": "Poland, Central Europe",
+      "tags": [
+        "Lead",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://zoolatech.com/career/vacancies/lead-full-stack-engineer-react-nodejs-nodejs-react-wroclaw-poland-279214.html",
+      "firstSeen": "2026-12-30T07:52:52Z"
     }
   ]
 }
