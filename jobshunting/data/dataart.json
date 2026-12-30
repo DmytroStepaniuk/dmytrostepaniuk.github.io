@@ -1,0 +1,62 @@
+{
+  "id": "dataart",
+  "company": "DataArt",
+  "careersUrl": "https://www.dataart.team/vacancies",
+  "checkedAt": "2026-12-30T18:57:03Z",
+  "jobs": [
+    {
+      "slug": "DOP00346",
+      "title": "Lead Platform Engineer, Cloud Infrastructure (AWS)",
+      "location": "Remote Poland, Poland",
+      "tags": [
+        "DevOps",
+        "AWS"
+      ],
+      "url": "https://www.dataart.team/vacancies/dop00346",
+      "firstSeen": "2026-12-30T18:57:03Z"
+    },
+    {
+      "slug": "ML00197",
+      "title": "Senior AI Developer with Microsoft Foundry, Financial Platform",
+      "location": "Remote Ukraine, Remote Poland, Poland, Ukraine",
+      "tags": [
+        "AI and ML",
+        "AI"
+      ],
+      "url": "https://www.dataart.team/vacancies/ml00197",
+      "firstSeen": "2026-12-30T18:57:03Z"
+    },
+    {
+      "slug": "SEE00047",
+      "title": "Cloud Security Engineer",
+      "location": "Remote Ukraine, Remote Poland, Poland, Ukraine",
+      "tags": [
+        "Security Engineer"
+      ],
+      "url": "https://www.dataart.team/vacancies/see00047",
+      "firstSeen": "2026-12-30T18:57:03Z"
+    },
+    {
+      "slug": "ML00195",
+      "title": "Senior/Lead ML Engineer, Computer Vision",
+      "location": "Remote Ukraine, Remote Poland, Poland, Ukraine",
+      "tags": [
+        "AI and ML",
+        "ML"
+      ],
+      "url": "https://www.dataart.team/vacancies/ml00195",
+      "firstSeen": "2026-12-30T18:57:03Z"
+    },
+    {
+      "slug": "ML00057",
+      "title": "Senior AI Engineer",
+      "location": "Remote Poland, Poland",
+      "tags": [
+        "AI and ML",
+        "AI"
+      ],
+      "url": "https://www.dataart.team/vacancies/ml00057",
+      "firstSeen": "2026-12-30T18:57:03Z"
+    }
+  ]
+}

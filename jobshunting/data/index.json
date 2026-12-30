@@ -29,6 +29,11 @@
       "id": "dou",
       "name": "DOU",
       "careersUrl": "https://jobs.dou.ua/vacancies/"
+    },
+    {
+      "id": "dataart",
+      "name": "DataArt",
+      "careersUrl": "https://www.dataart.team/vacancies"
     }
   ]
 }
