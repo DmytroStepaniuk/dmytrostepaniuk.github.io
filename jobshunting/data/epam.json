@@ -2,7 +2,7 @@
   "id": "epam",
   "company": "EPAM",
   "careersUrl": "https://careers.epam.com/en/jobs/ukraine?vacancy_type=remote",
-  "checkedAt": "2026-12-29T07:51:23Z",
+  "checkedAt": "2026-12-30T07:51:46Z",
   "jobs": [
     {
       "slug": "bltrseyrkndsjo8zpje",
@@ -806,21 +806,6 @@
       ],
       "url": "https://careers.epam.com/en/vacancy/blt08rdnph411poyglj_en",
       "posted": "2026-11-20T10:05:17.889Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "bltn5dqlcgmgfiwf31p",
-      "title": "Lead DevOps Engineer",
-      "location": "Armenia, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Belarus (remote)",
-      "tags": [
-        "DevOps",
-        "Ansible",
-        "OpenTofu",
-        "Terraform",
-        "GitOps"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltn5dqlcgmgfiwf31p_en",
-      "posted": "2026-11-20T10:05:17.781Z",
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
@@ -2034,41 +2019,6 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
-      "slug": "bltekzntmtcjai2abv9",
-      "title": "Senior DevOps Engineer",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "Microsoft Azure",
-        "Azure App Service",
-        "Azure DevOps",
-        "Azure Kubernetes Service",
-        "Azure Monitor",
-        "Dynatrace",
-        "Seq"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltekzntmtcjai2abv9_en",
-      "posted": "2026-11-11T14:09:35.874Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "blt7c32dn0et5vjfz56",
-      "title": "Senior/Lead DevOps Engineer (AWS)",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "Amazon Web Services",
-        "Docker",
-        "Jenkins",
-        "Kubernetes",
-        "Python",
-        "Terraform",
-        "Ansible",
-        "Apache HBase"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/blt7c32dn0et5vjfz56_en",
-      "posted": "2026-11-10T11:11:01.391Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
       "slug": "bltgnmq3tuf6o2epq0z",
       "title": "Senior DevOps / Platform Engineer - AI Agent Platform",
       "location": "Poland (remote)",
@@ -2350,24 +2300,6 @@
       "url": "https://careers.epam.com/en/vacancy/bltd8s3ni5vs982rgvb_en",
       "posted": "2026-10-29T14:11:41.181Z",
       "firstSeen": "2026-12-25T13:20:04Z"
-    },
-    {
-      "slug": "bltxxarc8lvr675noh4",
-      "title": "Senior AI Infrastructure Engineer",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "DevOps",
-        "Cloud Platforms",
-        "Docker",
-        "Kubernetes",
-        "Linux Administration",
-        "Observability and troubleshooting in distributed systems",
-        "Scripting Languages",
-        "Bash"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltxxarc8lvr675noh4_en",
-      "posted": "2026-10-28T13:30:23.544Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
       "slug": "bltojpp6wxu2oiaph2m",
@@ -2839,23 +2771,6 @@
       ],
       "url": "https://careers.epam.com/en/vacancy/bltg5r2lnlra6f30s8p_en",
       "posted": "2026-09-29T08:31:39.998Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "bltk4mp9gm7hgfw2l2n",
-      "title": "Senior DevOps - Alibaba Cloud",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "DevOps",
-        "Alibaba Cloud",
-        "Azure DevOps",
-        "GitHub",
-        "Infrastructure as Code development and maintenance",
-        "Scripting Languages",
-        "Terraform"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltk4mp9gm7hgfw2l2n_en",
-      "posted": "2026-09-29T08:31:39.685Z",
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
@@ -3351,22 +3266,6 @@
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
-      "slug": "bltxgeumq3a32rqqs2z",
-      "title": "Lead Generative AI Operations Engineer (GenAI Ops)",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "Generative AI Operations",
-        "Gen AI in SDLC",
-        "AI Safety",
-        "AI Security",
-        "AI Agents Design and Integration",
-        "AI Governance"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltxgeumq3a32rqqs2z_en",
-      "posted": "2026-09-29T08:31:19.247Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
       "slug": "blt0f33b8fe336eb16f",
       "title": "Senior Data DevOps Engineer with Azure",
       "location": "Ukraine (remote)",
@@ -3375,17 +3274,6 @@
       ],
       "url": "https://careers.epam.com/en/vacancy/blt0f33b8fe336eb16f_en",
       "posted": "2026-09-29T08:31:17.995Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "blt4wc1yxus0m57zxpf",
-      "title": "Senior DevOps Engineer",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "DevOps"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/blt4wc1yxus0m57zxpf_en",
-      "posted": "2026-09-29T08:31:17.946Z",
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
@@ -3549,21 +3437,6 @@
       ],
       "url": "https://careers.epam.com/en/vacancy/blt04ioolixlchiiq1q_en",
       "posted": "2026-09-29T08:31:12.788Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "bltdp1cwq6uvdoq574c",
-      "title": "Lead DevOps Engineer",
-      "location": "Armenia, Georgia, Kazakhstan, Kyrgyzstan, Ukraine, Belarus (remote)",
-      "tags": [
-        "DevOps",
-        "Ansible",
-        "OpenTofu",
-        "Terraform",
-        "GitOps"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltdp1cwq6uvdoq574c_en",
-      "posted": "2026-09-29T08:31:12.163Z",
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
@@ -3998,23 +3871,6 @@
       ],
       "url": "https://careers.epam.com/en/vacancy/blt01515545adbc33bb_en",
       "posted": "2026-09-29T08:30:49.672Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "blt5kdqm2ea9rru5nqi",
-      "title": "Senior DevOps Engineer",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "DevOps",
-        "Alibaba Cloud",
-        "Azure DevOps",
-        "GitHub",
-        "Infrastructure as Code development and maintenance",
-        "Scripting Languages",
-        "Terraform"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/blt5kdqm2ea9rru5nqi_en",
-      "posted": "2026-09-29T08:30:49.332Z",
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
