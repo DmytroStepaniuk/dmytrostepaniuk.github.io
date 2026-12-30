@@ -2,7 +2,7 @@
   "id": "svitla",
   "company": "Svitla Systems",
   "careersUrl": "https://svitla.com/career",
-  "checkedAt": "2026-12-29T07:47:24Z",
+  "checkedAt": "2026-12-30T07:47:32Z",
   "jobs": [
     {
       "slug": "ai-pod-lead-1798048108",
@@ -19,6 +19,23 @@
       "url": "https://svitla.com/career/job/ai-pod-lead-1798048108",
       "posted": "2026-12-23T17:48:28.000Z",
       "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "ai-workflow-engineer-1798045057",
+      "title": "AI WORKFLOW ENGINEER",
+      "location": "Remote",
+      "tags": [
+        "Python",
+        "TypeScript",
+        "LLM",
+        "AI Agents",
+        "Tool Calling",
+        "APIs",
+        "LLM Evals"
+      ],
+      "url": "https://svitla.com/career/job/ai-workflow-engineer-1798045057",
+      "posted": "2026-12-23T16:57:37.000Z",
+      "firstSeen": "2026-12-30T07:47:32Z"
     },
     {
       "slug": "senior-ai-engineer-voice-chat-1797852777",
@@ -254,6 +271,24 @@
       "url": "https://svitla.com/career/job/senior-infrastructure-engineerdevops-1794570166",
       "posted": "2026-11-13T11:42:47.000Z",
       "firstSeen": "2026-12-25T12:57:47Z"
+    },
+    {
+      "slug": "senior-java-engineer-1794563315",
+      "title": "Senior Java Engineer",
+      "location": "Poland",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Micronaut",
+        "Microservices",
+        "Azure",
+        "AWS",
+        "Terraform",
+        "PostgreSQL"
+      ],
+      "url": "https://svitla.com/career/job/senior-java-engineer-1794563315",
+      "posted": "2026-11-13T09:48:36.000Z",
+      "firstSeen": "2026-12-30T07:47:32Z"
     },
     {
       "slug": "principal-ai-engineer-1793265232",
