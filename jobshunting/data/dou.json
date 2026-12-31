@@ -2,7 +2,7 @@
   "id": "dou",
   "company": "DOU",
   "careersUrl": "https://jobs.dou.ua/vacancies/",
-  "checkedAt": "2026-12-30T18:46:32Z",
+  "checkedAt": "2026-12-31T08:56:50Z",
   "jobs": [
     {
       "slug": "383967",
@@ -616,7 +616,7 @@
     {
       "slug": "373588",
       "title": "Back-end Engineer (Go) @ SKELAR",
-      "location": "Київ, Львів, віддалено",
+      "location": "Київ, Львів, Варшава, віддалено",
       "tags": [
         "Golang",
         "Go"
