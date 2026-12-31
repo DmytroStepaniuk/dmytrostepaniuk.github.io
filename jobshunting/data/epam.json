@@ -2,7 +2,7 @@
   "id": "epam",
   "company": "EPAM",
   "careersUrl": "https://careers.epam.com/en/jobs/ukraine?vacancy_type=remote",
-  "checkedAt": "2026-12-30T07:51:46Z",
+  "checkedAt": "2026-12-31T07:51:22Z",
   "jobs": [
     {
       "slug": "bltrseyrkndsjo8zpje",
@@ -3706,8 +3706,8 @@
       "title": "Senior Site Reliability Engineer",
       "location": "Ukraine (remote)",
       "tags": [
-        "DevOps",
-        "Terraform",
+        "Site Reliability Engineering",
+        "HashiCorp Terraform",
         "New Relic",
         "Prometheus",
         "Grafana",
