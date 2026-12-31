@@ -2,7 +2,7 @@
   "id": "nix",
   "company": "N-iX",
   "careersUrl": "https://careers.n-ix.com/jobs/",
-  "checkedAt": "2026-12-30T07:54:09Z",
+  "checkedAt": "2026-12-31T07:54:04Z",
   "jobs": [
     {
       "slug": "4546592101",
@@ -14,6 +14,30 @@
       ],
       "url": "https://careers.n-ix.com/jobs/4546592101-devops-leader/",
       "firstSeen": "2026-12-25T14:42:04Z"
+    },
+    {
+      "slug": "4676191101",
+      "title": "Senior DevSecOps Engineer (AWS)",
+      "location": "Europe, Ukraine",
+      "tags": [
+        "Senior",
+        "DevOps",
+        "AWS",
+        "DevSecOps"
+      ],
+      "url": "https://careers.n-ix.com/jobs/4676191101-devops-senior/",
+      "firstSeen": "2026-12-31T07:54:04Z"
+    },
+    {
+      "slug": "4675282101",
+      "title": "Lead .NET Full-Stack Engineer",
+      "location": "Europe",
+      "tags": [
+        "Lead",
+        ".NET"
+      ],
+      "url": "https://careers.n-ix.com/jobs/4675282101-net-leader/",
+      "firstSeen": "2026-12-30T07:54:09Z"
     },
     {
       "slug": "4511884101",
@@ -37,17 +61,6 @@
       ],
       "url": "https://careers.n-ix.com/jobs/4522694101-python-senior/",
       "firstSeen": "2026-12-25T14:42:04Z"
-    },
-    {
-      "slug": "4675282101",
-      "title": "Lead .NET Full-Stack Engineer",
-      "location": "Europe",
-      "tags": [
-        "Lead",
-        ".NET"
-      ],
-      "url": "https://careers.n-ix.com/jobs/4675282101-net-leader/",
-      "firstSeen": "2026-12-30T07:54:09Z"
     },
     {
       "slug": "4671815101",
