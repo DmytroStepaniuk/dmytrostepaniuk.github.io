@@ -2,8 +2,26 @@
   "id": "svitla",
   "company": "Svitla Systems",
   "careersUrl": "https://svitla.com/career",
-  "checkedAt": "2026-12-31T07:47:12Z",
+  "checkedAt": "2027-01-01T07:47:12Z",
   "jobs": [
+    {
+      "slug": "java-backend-developer-1798717354",
+      "title": "Java Backend Developer",
+      "location": "Poland",
+      "tags": [
+        "Java",
+        "Microservices",
+        "REST",
+        "AWS",
+        "Kubernetes",
+        "Docker",
+        "Oracle",
+        "CI/CD"
+      ],
+      "url": "https://svitla.com/career/job/java-backend-developer-1798717354",
+      "posted": "2026-12-31T11:42:35.000Z",
+      "firstSeen": "2027-01-01T07:47:12Z"
+    },
     {
       "slug": "ai-pod-lead-1798048108",
       "title": "AI Pod Lead",
