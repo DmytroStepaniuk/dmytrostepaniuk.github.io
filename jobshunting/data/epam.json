@@ -2,7 +2,7 @@
   "id": "epam",
   "company": "EPAM",
   "careersUrl": "https://careers.epam.com/en/jobs/ukraine?vacancy_type=remote",
-  "checkedAt": "2026-12-31T07:51:22Z",
+  "checkedAt": "2027-01-01T07:51:32Z",
   "jobs": [
     {
       "slug": "bltrseyrkndsjo8zpje",
@@ -345,24 +345,6 @@
       "url": "https://careers.epam.com/en/vacancy/bltce99bd427bf423c0_en",
       "posted": "2026-12-16T11:22:46.581Z",
       "firstSeen": "2026-12-25T13:20:04Z"
-    },
-    {
-      "slug": "bltk0hxjj2pzg55g353",
-      "title": "EPAM - Senior Liferay Full Stack Developer",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "Java",
-        "JavaScript",
-        "OSGi",
-        "REST API",
-        "ReactJS",
-        "Docker",
-        "Elasticsearch",
-        "Github Copilot"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltk0hxjj2pzg55g353_en",
-      "posted": "2026-12-14T13:31:28.040Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
       "slug": "bltn84zl2klj3gfdmk2",
@@ -2754,23 +2736,6 @@
       ],
       "url": "https://careers.epam.com/en/vacancy/blt2kvfi8auvvic2l1r_en",
       "posted": "2026-09-29T08:31:40.519Z",
-      "firstSeen": "2026-12-25T13:15:53Z"
-    },
-    {
-      "slug": "bltg5r2lnlra6f30s8p",
-      "title": "Senior Observability Engineer (New Relic Consolidation)",
-      "location": "Ukraine (remote)",
-      "tags": [
-        "Site Reliability Engineering",
-        "New Relic",
-        "OpenTelemetry",
-        "Terraform",
-        "Amazon CloudWatch",
-        "Amazon Bedrock AgentCore",
-        "Amazon Web Services"
-      ],
-      "url": "https://careers.epam.com/en/vacancy/bltg5r2lnlra6f30s8p_en",
-      "posted": "2026-09-29T08:31:39.998Z",
       "firstSeen": "2026-12-25T13:15:53Z"
     },
     {
