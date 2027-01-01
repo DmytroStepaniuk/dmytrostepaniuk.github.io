@@ -2,7 +2,7 @@
   "id": "nix",
   "company": "N-iX",
   "careersUrl": "https://careers.n-ix.com/jobs/",
-  "checkedAt": "2026-12-31T07:54:04Z",
+  "checkedAt": "2027-01-01T07:54:05Z",
   "jobs": [
     {
       "slug": "4546592101",
@@ -31,7 +31,7 @@
     {
       "slug": "4675282101",
       "title": "Lead .NET Full-Stack Engineer",
-      "location": "Europe",
+      "location": "Poland",
       "tags": [
         "Lead",
         ".NET"
@@ -270,19 +270,6 @@
         "AI Engineering"
       ],
       "url": "https://careers.n-ix.com/jobs/4668581101-ai-engineering-middle/",
-      "firstSeen": "2026-12-25T14:42:04Z"
-    },
-    {
-      "slug": "4548929101",
-      "title": "Senior DevOps Engineer (Azure+AWS)",
-      "location": "Europe, Ukraine",
-      "tags": [
-        "Senior",
-        "DevOps",
-        "Azure",
-        "AWS"
-      ],
-      "url": "https://careers.n-ix.com/jobs/4548929101-devops-senior/",
       "firstSeen": "2026-12-25T14:42:04Z"
     },
     {
